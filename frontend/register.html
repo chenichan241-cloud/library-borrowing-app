@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สมัครสมาชิก | Library App</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <main class="login-container">
+
+        <section class="form-section">
+            <div class="form-content">
+
+                <div class="mobile-logo">📚 LIBRARY APP</div>
+
+                <span class="form-label">CREATE ACCOUNT</span>
+
+                <h2>สมัครสมาชิก</h2>
+
+                <p class="description">
+                    สร้างบัญชีเพื่อเข้าใช้งานระบบยืม-คืนหนังสือ
+                </p>
+
+                <form id="registerForm">
+
+                    <div class="input-group">
+                        <label for="fullname">ชื่อ-นามสกุล</label>
+                        <input type="text" id="fullname"
+                            placeholder="กรอกชื่อ-นามสกุล" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="username">ชื่อผู้ใช้งาน</label>
+                        <input type="text" id="username"
+                            placeholder="ตั้งชื่อผู้ใช้งาน" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="password">รหัสผ่าน</label>
+                        <input type="password" id="password"
+                            placeholder="กำหนดรหัสผ่าน"
+                            minlength="4" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="confirmPassword">ยืนยันรหัสผ่าน</label>
+                        <input type="password" id="confirmPassword"
+                            placeholder="กรอกรหัสผ่านอีกครั้ง"
+                            minlength="4" required>
+                    </div>
+
+                    <button type="submit" class="login-button">
+                        สมัครสมาชิก <span>→</span>
+                    </button>
+
+                    <p id="message" class="message"></p>
+
+                </form>
+
+                <div class="register-link">
+                    มีบัญชีแล้ว?
+                    <a href="index.html">เข้าสู่ระบบ</a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <script src="js/register.js"></script>
+
+</body>
+</html>

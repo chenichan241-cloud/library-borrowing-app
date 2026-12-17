@@ -11,7 +11,9 @@
 
 <div class="app-container">
 
+    <!-- Sidebar -->
     <aside class="sidebar">
+
         <div class="logo">
             <span>📚</span>
             <h2>LIBRARY APP</h2>
@@ -20,110 +22,213 @@
         <p class="menu-title">MAIN MENU</p>
 
         <nav>
-            <a href="home.html" class="menu-item active">▦ หน้าหลัก</a>
-            <a href="#" class="menu-item">▤ รายการหนังสือ</a>
-            <a href="#" class="menu-item">＋ ยืมหนังสือ</a>
-            <a href="#" class="menu-item">✓ คืนหนังสือ</a>
-            <a href="#" class="menu-item">◷ ประวัติการยืม-คืน</a>
+            <a href="home.html" class="menu-item active">
+                <span>▦</span> หน้าหลัก
+            </a>
+            <a href="#books" class="menu-item">
+                <span>▤</span> รายการหนังสือ
+            </a>
+            <a href="#quick-actions" class="menu-item">
+                <span>＋</span> ยืมหนังสือ
+            </a>
+            <a href="#quick-actions" class="menu-item">
+                <span>✓</span> คืนหนังสือ
+            </a>
+            <a href="#recentActivity" class="menu-item">
+                <span>◷</span> ประวัติการยืม-คืน
+            </a>
         </nav>
 
         <p class="menu-title">ACCOUNT</p>
 
         <nav>
-            <a href="#" class="menu-item">♙ ข้อมูลสมาชิก</a>
-            <a href="#" class="menu-item" id="logout">↪ ออกจากระบบ</a>
+            <a href="#profile" class="menu-item">
+                <span>♙</span> ข้อมูลสมาชิก
+            </a>
+            <a href="#" class="menu-item" id="logout">
+                <span>↪</span> ออกจากระบบ
+            </a>
         </nav>
 
         <div class="sidebar-footer">
             LIBRARY BORROWING SYSTEM
+            <small>Version 1.0.0</small>
         </div>
+
     </aside>
 
+    <!-- Main Content -->
     <main class="main-content">
 
+        <!-- Header -->
         <header class="topbar">
+
             <div>
-                <h2>หน้าหลัก</h2>
-                <p>ยินดีต้อนรับเข้าสู่ระบบห้องสมุด</p>
+                <h2>ภาพรวมระบบ</h2>
+                <p id="currentDate">ยินดีต้อนรับเข้าสู่ระบบห้องสมุด</p>
             </div>
 
-            <div class="user-profile">
-                <div class="avatar">U</div>
+            <div class="user-profile" id="profile">
+
+                <div class="avatar" id="userAvatar">U</div>
+
                 <div>
-                    <strong>ผู้ใช้งาน</strong>
+                    <strong id="userName">ผู้ใช้งาน</strong>
                     <small>สมาชิกทั่วไป</small>
                 </div>
+
             </div>
+
         </header>
 
+        <!-- Welcome Banner -->
         <section class="welcome-banner">
+
             <div>
                 <span>WELCOME BACK!</span>
-                <h1>ยินดีต้อนรับสู่ห้องสมุด</h1>
-                <p>ค้นหาหนังสือเล่มโปรดของคุณ และเริ่มต้นการเรียนรู้ได้เลย</p>
+
+                <h1 id="welcomeName">
+                    ยินดีต้อนรับสู่ห้องสมุด
+                </h1>
+
+                <p>
+                    ค้นหาหนังสือเล่มโปรดของคุณ
+                    และเริ่มต้นการเรียนรู้ได้เลย
+                </p>
             </div>
+
             <div class="banner-icon">📚</div>
+
         </section>
 
+        <!-- Statistics -->
         <section class="stats-grid">
 
             <div class="stat-card">
                 <div class="stat-icon blue">📚</div>
                 <p>หนังสือทั้งหมด</p>
-                <h2>120</h2>
+                <h2 id="totalBooks">0</h2>
                 <small>รายการหนังสือในระบบ</small>
             </div>
 
             <div class="stat-card">
                 <div class="stat-icon green">✓</div>
                 <p>หนังสือที่ว่าง</p>
-                <h2>85</h2>
+                <h2 id="availableBooks">0</h2>
                 <small>สามารถยืมได้</small>
             </div>
 
             <div class="stat-card">
                 <div class="stat-icon orange">↗</div>
                 <p>หนังสือที่ถูกยืม</p>
-                <h2>35</h2>
+                <h2 id="borrowedBooks">0</h2>
                 <small>กำลังถูกยืม</small>
             </div>
 
             <div class="stat-card">
                 <div class="stat-icon purple">◷</div>
                 <p>รายการยืมทั้งหมด</p>
-                <h2>248</h2>
+                <h2 id="totalTransactions">0</h2>
                 <small>รายการสะสม</small>
             </div>
 
         </section>
 
-        <section class="content-section">
+        <!-- Quick Actions -->
+        <section class="quick-section" id="quick-actions">
 
             <div class="section-header">
+                <div>
+                    <h2>เมนูการใช้งาน</h2>
+                    <p>เลือกฟังก์ชันที่ต้องการใช้งาน</p>
+                </div>
+            </div>
+
+            <div class="quick-grid">
+
+                <a href="#books" class="quick-card">
+                    <div class="quick-icon blue">🔍</div>
+                    <div>
+                        <h3>ค้นหาหนังสือ</h3>
+                        <p>ค้นหารายการหนังสือ</p>
+                    </div>
+                    <span class="quick-arrow">→</span>
+                </a>
+
+                <a href="#books" class="quick-card">
+                    <div class="quick-icon green">📖</div>
+                    <div>
+                        <h3>ยืมหนังสือ</h3>
+                        <p>เลือกหนังสือที่ต้องการยืม</p>
+                    </div>
+                    <span class="quick-arrow">→</span>
+                </a>
+
+                <a href="#recentActivity" class="quick-card">
+                    <div class="quick-icon orange">↩</div>
+                    <div>
+                        <h3>คืนหนังสือ</h3>
+                        <p>ตรวจสอบรายการที่กำลังยืม</p>
+                    </div>
+                    <span class="quick-arrow">→</span>
+                </a>
+
+                <a href="#recentActivity" class="quick-card">
+                    <div class="quick-icon purple">📋</div>
+                    <div>
+                        <h3>ประวัติการยืม</h3>
+                        <p>ดูประวัติการทำรายการ</p>
+                    </div>
+                    <span class="quick-arrow">→</span>
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Recommended Books -->
+        <section class="content-section" id="books">
+
+            <div class="section-header">
+
                 <div>
                     <h2>หนังสือแนะนำ</h2>
                     <p>เลือกหนังสือที่คุณสนใจ</p>
                 </div>
-                <a href="#">ดูทั้งหมด →</a>
+
+                <span class="book-count" id="bookCount">
+                    3 รายการ
+                </span>
+
             </div>
 
-            <div class="book-grid">
+            <!-- Search -->
+            <div class="search-box">
+                <span>🔍</span>
+                <input
+                    type="text"
+                    id="bookSearch"
+                    placeholder="ค้นหาชื่อหนังสือหรือหมวดหมู่..."
+                >
+            </div>
 
-                <div class="book-card">
+            <div class="book-grid" id="bookGrid">
+
+                <div class="book-card" data-title="พื้นฐานการเขียนโปรแกรม" data-category="เทคโนโลยี">
                     <div class="book-cover cover-blue">📘</div>
                     <h3>พื้นฐานการเขียนโปรแกรม</h3>
                     <p>หมวดหมู่: เทคโนโลยี</p>
                     <span class="available">● ว่าง</span>
                 </div>
 
-                <div class="book-card">
+                <div class="book-card" data-title="การพัฒนาเว็บไซต์" data-category="คอมพิวเตอร์">
                     <div class="book-cover cover-orange">📙</div>
                     <h3>การพัฒนาเว็บไซต์</h3>
                     <p>หมวดหมู่: คอมพิวเตอร์</p>
                     <span class="available">● ว่าง</span>
                 </div>
 
-                <div class="book-card">
+                <div class="book-card" data-title="การออกแบบฐานข้อมูล" data-category="เทคโนโลยี">
                     <div class="book-cover cover-purple">📕</div>
                     <h3>การออกแบบฐานข้อมูล</h3>
                     <p>หมวดหมู่: เทคโนโลยี</p>
@@ -132,11 +237,57 @@
 
             </div>
 
+            <p id="noBooks" class="empty-message" hidden>
+                ไม่พบหนังสือที่ค้นหา
+            </p>
+
         </section>
 
+        <!-- Recent Transactions -->
+        <section class="content-section recent-section" id="recentActivity">
+
+            <div class="section-header">
+                <div>
+                    <h2>รายการยืม-คืนล่าสุด</h2>
+                    <p>ติดตามรายการทำธุรกรรมของสมาชิก</p>
+                </div>
+            </div>
+
+            <div class="table-wrapper">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ชื่อหนังสือ</th>
+                            <th>ผู้ทำรายการ</th>
+                            <th>วันที่</th>
+                            <th>สถานะ</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="transactionList">
+                        <tr>
+                            <td colspan="4" class="empty-row">
+                                ยังไม่มีรายการยืม-คืน
+                            </td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <footer class="page-footer">
+            © 2026 LIBRARY APP | ระบบจัดการยืม-คืนหนังสือ
+        </footer>
+
     </main>
+
 </div>
 
 <script src="js/home.js"></script>
+
 </body>
 </html>

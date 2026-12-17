@@ -1,44 +1,61 @@
 
-const loginForm = document.getElementById('loginForm');
-const passwordInput = document.getElementById('password');
-const togglePassword = document.getElementById('togglePassword');
-const message = document.getElementById('message');
+// ==================================
+// ระบบเข้าสู่ระบบ LIBRARY APP
+// ==================================
 
-// แสดงหรือซ่อนรหัสผ่าน
-togglePassword.addEventListener('click', function () {
-    if (passwordInput.type === 'password') {
-        passwordInput.type = 'text';
-        togglePassword.textContent = 'ซ่อน';
+const loginForm = document.getElementById("loginForm");
+const message = document.getElementById("message");
+
+// ระบบแสดงและซ่อนรหัสผ่าน
+const togglePassword = document.getElementById("togglePassword");
+const passwordInput = document.getElementById("password");
+
+togglePassword.addEventListener("click", function () {
+    if (passwordInput.type === "password") {
+        passwordInput.type = "text";
+        togglePassword.textContent = "ซ่อน";
     } else {
-        passwordInput.type = 'password';
-        togglePassword.textContent = 'แสดง';
+        passwordInput.type = "password";
+        togglePassword.textContent = "แสดง";
     }
 });
 
-// ทดลองเข้าสู่ระบบ
-loginForm.addEventListener('submit', function (event) {
+// ระบบ Login
+loginForm.addEventListener("submit", function (event) {
     event.preventDefault();
 
-    const username = document.getElementById('username').value.trim();
+    const username = document.getElementById("username").value.trim();
     const password = passwordInput.value;
 
-    if (!username || !password) {
-        message.textContent = 'กรุณากรอกข้อมูลให้ครบถ้วน';
-        message.style.color = '#dc2626';
-        return;
+    // ดึงข้อมูลสมาชิกจาก localStorage
+    const users = JSON.parse(localStorage.getItem("users")) || [];
+
+    // ตรวจสอบบัญชีสมาชิก
+    const user = users.find(function (item) {
+        return item.username === username &&
+               item.password === password;
+    });
+
+    if (user) {
+
+        // บันทึกข้อมูลผู้ใช้งานปัจจุบัน
+        localStorage.setItem("currentUser", JSON.stringify({
+            fullname: user.fullname,
+            username: user.username
+        }));
+
+        message.textContent = "เข้าสู่ระบบสำเร็จ!";
+        message.style.color = "green";
+
+        // ไปยังหน้าเมนูหลัก
+        setTimeout(function () {
+            window.location.href = "home.html";
+        }, 500);
+
+    } else {
+
+        message.textContent = "ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง";
+        message.style.color = "red";
+
     }
-
-    message.textContent = 'เข้าสู่ระบบทดลองสำเร็จ';
-    message.style.color = '#15803d';
-
-    // ไปยังหน้าเมนูหลัก
-    setTimeout(function () {
-        window.location.href = 'home.html';
-    }, 500);
-});
-
-// ปุ่มสมัครสมาชิก
-document.getElementById('registerLink').addEventListener('click', function (event) {
-    event.preventDefault();
-    alert('หน้าสมัครสมาชิกกำลังอยู่ระหว่างการพัฒนา');
 });
