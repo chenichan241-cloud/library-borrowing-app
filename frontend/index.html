@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library App | เข้าสู่ระบบ</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <main class="login-container">
+
+        <!-- ส่วนแนะนำระบบ -->
+        <section class="welcome-section">
+            <div class="brand">
+                <div class="brand-icon">📚</div>
+                <span>LIBRARY APP</span>
+            </div>
+
+            <div class="welcome-content">
+                <span class="tagline">WELCOME TO OUR LIBRARY</span>
+
+                <h1>เปิดโลกแห่งการเรียนรู้<br>
+                    ได้ทุกที่ ทุกเวลา
+                </h1>
+
+                <p>
+                    ระบบยืม-คืนหนังสือออนไลน์
+                    ค้นหาหนังสือที่คุณสนใจ
+                    และจัดการการยืมคืนได้อย่างสะดวก
+                </p>
+            </div>
+
+            <div class="welcome-footer">
+                LIBRARY BORROWING SYSTEM © 2026
+            </div>
+        </section>
+
+        <!-- ส่วนเข้าสู่ระบบ -->
+        <section class="form-section">
+
+            <div class="form-content">
+
+                <div class="mobile-logo">📚 LIBRARY APP</div>
+
+                <span class="form-label">MEMBER LOGIN</span>
+
+                <h2>เข้าสู่ระบบ</h2>
+
+                <p class="description">
+                    ยินดีต้อนรับกลับมา กรุณากรอกข้อมูลเพื่อเข้าใช้งาน
+                </p>
+
+                <form id="loginForm">
+
+                    <div class="input-group">
+                        <label for="username">ชื่อผู้ใช้งาน</label>
+
+                        <input
+                            type="text"
+                            id="username"
+                            placeholder="กรอกชื่อผู้ใช้งาน"
+                            autocomplete="username"
+                            required
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <label for="password">รหัสผ่าน</label>
+
+                        <div class="password-wrapper">
+                            <input
+                                type="password"
+                                id="password"
+                                placeholder="กรอกรหัสผ่าน"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                id="togglePassword"
+                                class="toggle-password"
+                            >
+                                แสดง
+                            </button>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="login-button">
+                        เข้าสู่ระบบ
+                        <span>→</span>
+                    </button>
+
+                    <p id="message" class="message"></p>
+
+                </form>
+
+                <div class="register-link">
+                    ยังไม่มีบัญชี?
+                    <a href="#" id="registerLink">สมัครสมาชิก</a>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
