@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library App | Dashboard</title>
+    <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <div class="logo">
+            <span>📚</span>
+            <h2>LIBRARY APP</h2>
+        </div>
+
+        <p class="menu-title">MAIN MENU</p>
+
+        <nav>
+            <a href="home.html" class="menu-item active">▦ หน้าหลัก</a>
+            <a href="#" class="menu-item">▤ รายการหนังสือ</a>
+            <a href="#" class="menu-item">＋ ยืมหนังสือ</a>
+            <a href="#" class="menu-item">✓ คืนหนังสือ</a>
+            <a href="#" class="menu-item">◷ ประวัติการยืม-คืน</a>
+        </nav>
+
+        <p class="menu-title">ACCOUNT</p>
+
+        <nav>
+            <a href="#" class="menu-item">♙ ข้อมูลสมาชิก</a>
+            <a href="#" class="menu-item" id="logout">↪ ออกจากระบบ</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            LIBRARY BORROWING SYSTEM
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>หน้าหลัก</h2>
+                <p>ยินดีต้อนรับเข้าสู่ระบบห้องสมุด</p>
+            </div>
+
+            <div class="user-profile">
+                <div class="avatar">U</div>
+                <div>
+                    <strong>ผู้ใช้งาน</strong>
+                    <small>สมาชิกทั่วไป</small>
+                </div>
+            </div>
+        </header>
+
+        <section class="welcome-banner">
+            <div>
+                <span>WELCOME BACK!</span>
+                <h1>ยินดีต้อนรับสู่ห้องสมุด</h1>
+                <p>ค้นหาหนังสือเล่มโปรดของคุณ และเริ่มต้นการเรียนรู้ได้เลย</p>
+            </div>
+            <div class="banner-icon">📚</div>
+        </section>
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-icon blue">📚</div>
+                <p>หนังสือทั้งหมด</p>
+                <h2>120</h2>
+                <small>รายการหนังสือในระบบ</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">✓</div>
+                <p>หนังสือที่ว่าง</p>
+                <h2>85</h2>
+                <small>สามารถยืมได้</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">↗</div>
+                <p>หนังสือที่ถูกยืม</p>
+                <h2>35</h2>
+                <small>กำลังถูกยืม</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon purple">◷</div>
+                <p>รายการยืมทั้งหมด</p>
+                <h2>248</h2>
+                <small>รายการสะสม</small>
+            </div>
+
+        </section>
+
+        <section class="content-section">
+
+            <div class="section-header">
+                <div>
+                    <h2>หนังสือแนะนำ</h2>
+                    <p>เลือกหนังสือที่คุณสนใจ</p>
+                </div>
+                <a href="#">ดูทั้งหมด →</a>
+            </div>
+
+            <div class="book-grid">
+
+                <div class="book-card">
+                    <div class="book-cover cover-blue">📘</div>
+                    <h3>พื้นฐานการเขียนโปรแกรม</h3>
+                    <p>หมวดหมู่: เทคโนโลยี</p>
+                    <span class="available">● ว่าง</span>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-cover cover-orange">📙</div>
+                    <h3>การพัฒนาเว็บไซต์</h3>
+                    <p>หมวดหมู่: คอมพิวเตอร์</p>
+                    <span class="available">● ว่าง</span>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-cover cover-purple">📕</div>
+                    <h3>การออกแบบฐานข้อมูล</h3>
+                    <p>หมวดหมู่: เทคโนโลยี</p>
+                    <span class="borrowed">● ถูกยืมแล้ว</span>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+<script src="js/home.js"></script>
+</body>
+</html>

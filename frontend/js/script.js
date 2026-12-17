@@ -28,11 +28,16 @@ loginForm.addEventListener('submit', function (event) {
         return;
     }
 
-    message.textContent = 'ข้อมูลครบแล้ว พร้อมเชื่อมต่อระบบเข้าสู่ระบบ';
+    message.textContent = 'เข้าสู่ระบบทดลองสำเร็จ';
     message.style.color = '#15803d';
+
+    // ไปยังหน้าเมนูหลัก
+    setTimeout(function () {
+        window.location.href = 'home.html';
+    }, 500);
 });
 
-// ปุ่มสมัครสมาชิก (ยังไม่สร้างหน้าสมัคร)
+// ปุ่มสมัครสมาชิก
 document.getElementById('registerLink').addEventListener('click', function (event) {
     event.preventDefault();
     alert('หน้าสมัครสมาชิกกำลังอยู่ระหว่างการพัฒนา');
